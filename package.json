@@ -1,8 +1,0 @@
-{
-  "dependencies": {
-    "lucide-react": "^1.94.0",
-    "react-hot-toast": "^2.6.1",
-    "react-player": "^2.10.1",
-    "react-router-dom": "^7.18.8"
-  }
-}
